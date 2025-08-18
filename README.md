@@ -1,1 +1,2 @@
-# data-collection
+# Código utilizado para fazer webscraping do site imdb.
+# Coleta diversas informações, como título, gênero, país de origem, data de lançamento, keywords, nota, diretores, duração do filme, e salva como um arquivo csv, que pode ser carregado no pandas.
